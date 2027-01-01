@@ -20,8 +20,5 @@ With a plain chatbot, paste the body of the skill's `SKILL.md` into the chat
 
 ## Credit
 
-`direct-tutor` is adapted from Jane Street's
-[socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor),
-which teaches by asking questions. The structure of the session is theirs; the
-teaching loop and the evaluation rules are changed to direct instruction. Jane Street
-is not involved in this version. Both are under the MIT license.
+Adapted from Jane Street's
+[socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor).
